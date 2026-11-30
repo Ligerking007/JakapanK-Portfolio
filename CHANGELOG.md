@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 This project follows a practical date-based changelog. Version numbers are tracked in `package.json`.
 
+## [1.1.6] - 2026-11-30
+
+- Added bilingual contributor roles and outcomes for two featured projects.
+- Added a mobile preview for collapsed Current Projects.
+- Exposed the active navigation link and removed collapsed content from keyboard navigation.
+
 ## [1.1.5] - 2026-06-11
 
 ### Added

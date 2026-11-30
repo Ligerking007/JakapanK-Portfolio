@@ -297,7 +297,8 @@ const english: LocalizedContent = {
     {
       title: 'Telehealth / Telemedicine Platform',
       description: 'Healthcare delivery platform supporting remote consultation workflows across web, backend API, Android, iOS, and Azure services.',
-      impact: 'Improves access to patient care with scalable, integrated telemedicine capabilities.',
+      role: 'Developed and maintained telemedicine features across web, APIs, and mobile apps.',
+      impact: 'The demos show appointment booking and video consultations for patients and hospital staff.',
       technologies: ['.NET Core API', 'React', 'Android Kotlin', 'iOS Swift', 'Azure'],
       icon: MonitorCog,
       links: [
@@ -310,7 +311,8 @@ const english: LocalizedContent = {
     {
       title: 'Code Review Pilot AI',
       description: 'AI-assisted engineering workflow using tools such as Codex, Cursor, and ChatGPT to improve review quality and developer productivity.',
-      impact: 'Raises code quality by combining human review discipline with AI-assisted analysis.',
+      role: 'Developed a pilot for integrating AI-assisted analysis into the code review workflow.',
+      impact: 'The live demo shows how reviewers can use AI-assisted analysis as part of their review.',
       technologies: ['React Native', 'Expo', 'Node.js', 'NestJS', 'Prisma', 'PostgreSQL', 'OpenAI', 'GitHub OAuth'],
       icon: MessageSquareCode,
       links: [{ title: 'Live Demo', url: 'https://ligerking007.github.io/CodeReviewPilotAI', type: 'demo' }],
@@ -572,7 +574,8 @@ const thai: LocalizedContent = {
     {
       title: 'Telehealth / Telemedicine Platform',
       description: 'แพลตฟอร์ม Healthcare สำหรับ remote consultation ครอบคลุม Web, Backend API, Android, iOS และ Azure services',
-      impact: 'ช่วยเพิ่มการเข้าถึงการรักษาผ่าน telemedicine capabilities ที่ scale ได้และเชื่อมต่อระบบได้ดี',
+      role: 'พัฒนาและดูแลฟีเจอร์แพทย์ทางไกลบนเว็บ API และแอปมือถือ',
+      impact: 'วิดีโอตัวอย่างแสดงการจองนัดหมายและการปรึกษาผ่านวิดีโอสำหรับผู้ป่วยและเจ้าหน้าที่โรงพยาบาล',
       technologies: english.projects[0].technologies,
       icon: MonitorCog,
       links: [
@@ -585,7 +588,8 @@ const thai: LocalizedContent = {
     {
       title: 'Code Review Pilot AI',
       description: 'Workflow สำหรับ AI-assisted engineering โดยใช้ Codex, Cursor และ ChatGPT เพื่อเพิ่มคุณภาพ review และ productivity',
-      impact: 'ยกระดับคุณภาพโค้ดโดยผสาน human review discipline กับ AI-assisted analysis',
+      role: 'พัฒนาโครงการนำร่องเพื่อนำการวิเคราะห์ด้วย AI มาใช้ในขั้นตอนตรวจสอบโค้ด',
+      impact: 'เดโมแสดงวิธีที่ผู้ตรวจสอบนำผลวิเคราะห์จาก AI มาใช้ประกอบการตรวจโค้ด',
       technologies: english.projects[1].technologies,
       icon: MessageSquareCode,
       links: [{ title: 'ดูเดโม', url: 'https://ligerking007.github.io/CodeReviewPilotAI', type: 'demo' }],

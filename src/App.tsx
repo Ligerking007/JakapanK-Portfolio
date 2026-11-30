@@ -270,6 +270,7 @@ function Header({ activeSection, content, isMenuOpen, language, setActiveSection
               <a
                 key={item.href}
                 href={item.href}
+                aria-current={activeSection === item.href.slice(1) ? 'location' : undefined}
                 onClick={(event) => navigateToSection(event, item.href)}
                 className={`rounded-lg px-3 py-3 text-sm font-semibold transition ${
                   activeSection === item.href.replace('#', '')
@@ -363,6 +364,7 @@ function NavLink({
   return (
     <a
       href={item.href}
+      aria-current={isActive ? 'location' : undefined}
       onClick={(event) => onNavigate(event, item.href)}
       className={`rounded-lg px-3 py-2 text-sm font-semibold transition ${
         isActive
@@ -659,6 +661,7 @@ function Projects({ content, language }: { content: LocalizedContent; language: 
           eyebrow={content.labels.currentPhase}
           expandLabel={content.labels.expand}
           title={content.labels.currentProjects}
+          preview={content.projects.filter((project) => project.role).map((project) => project.title).join(' · ')}
           stats={[
             { label: content.labels.sampleProjects, value: content.projects.length, icon: MonitorCog },
           ]}
@@ -673,7 +676,13 @@ function Projects({ content, language }: { content: LocalizedContent; language: 
                 <project.icon className="text-cyan-700 dark:text-cyan-300" size={30} />
                 <h3 className="mt-4 text-xl font-bold text-navy-950 dark:text-white">{project.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-slate-700 dark:text-slate-300 sm:text-base">{project.description}</p>
+                {project.role && (
+                  <p className="mt-3 text-sm leading-6 text-slate-700 dark:text-slate-300">
+                    <strong>{language === 'th' ? 'บทบาทของผม' : 'My Role'}</strong>{' '}{project.role}
+                  </p>
+                )}
                 <p className="mt-4 rounded-lg border border-cyan-100 bg-cyan-50 p-3 text-sm font-medium leading-6 text-cyan-900 dark:border-cyan-300/20 dark:bg-cyan-300/10 dark:text-cyan-100">
+                  {project.role && <><strong>{language === 'th' ? 'ผลลัพธ์' : 'Outcome'}</strong>{' '}</>}
                   {project.impact}
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
@@ -852,6 +861,7 @@ function ExpandablePanel({
   defaultExpanded,
   eyebrow,
   expandLabel,
+  preview,
   stats,
   title,
 }: {
@@ -860,6 +870,7 @@ function ExpandablePanel({
   defaultExpanded: boolean;
   eyebrow: string;
   expandLabel: string;
+  preview?: string;
   stats: { label: string; value: number | string; icon: LucideIcon }[];
   title: string;
 }) {
@@ -882,6 +893,7 @@ function ExpandablePanel({
         <div className="min-w-0">
           <p className="break-words text-[11px] font-bold uppercase tracking-[0.14em] text-cyan-800 dark:text-cyan-200 sm:text-xs">{eyebrow}</p>
           <h3 className="mt-1.5 break-words text-xl font-bold text-navy-950 dark:text-white sm:text-2xl">{title}</h3>
+          {!isExpanded && preview && <p className="mt-2 break-words text-sm text-slate-700 dark:text-slate-300 md:hidden">{preview}</p>}
           <button
             type="button"
             onClick={() => setIsExpanded((current) => !current)}
@@ -908,7 +920,7 @@ function ExpandablePanel({
         transition={{ duration: 0.28, ease: 'easeOut' }}
         className="overflow-hidden"
         aria-hidden={!isExpanded}
-        style={{ pointerEvents: isExpanded ? 'auto' : 'none' }}
+        inert={!isExpanded}
       >
         <div className="pt-4">{children}</div>
       </motion.div>

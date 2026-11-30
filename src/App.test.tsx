@@ -48,7 +48,7 @@ describe('App', () => {
 
     expect(screen.getByRole('heading', { name: 'Enterprise Software Delivery' })).toBeInTheDocument();
     expect(screen.getByText('Building smarter systems through AI integration and AI-assisted development.')).toBeInTheDocument();
-    expect(screen.getByText('Version 1.1.5')).toBeInTheDocument();
+    expect(screen.getByText('Version 1.1.6')).toBeInTheDocument();
     expect(screen.getByText('Cross-Platform Development')).toBeInTheDocument();
     expect(screen.getByText('AI Integration & Engineering')).toBeInTheDocument();
     expect(screen.getByText('Agile & DevOps Practice')).toBeInTheDocument();
@@ -68,7 +68,7 @@ describe('App', () => {
     expect(screen.getAllByText('จักรพันธ์ กันตา').length).toBeGreaterThan(0);
     expect(screen.getByRole('heading', { name: 'การส่งมอบซอฟต์แวร์ระดับองค์กร' })).toBeInTheDocument();
     expect(screen.getByText(/สร้างด้วย React, Vite, TypeScript, Tailwind CSS และ GitHub Pages/)).toBeInTheDocument();
-    expect(screen.getByText('เวอร์ชัน 1.1.5')).toBeInTheDocument();
+    expect(screen.getByText('เวอร์ชัน 1.1.6')).toBeInTheDocument();
     expect(screen.getAllByText('ประสบการณ์').length).toBeGreaterThan(0);
     expect(screen.getAllByText('เขียนโค้ด').length).toBeGreaterThan(0);
     expect(screen.getByText('เก็บความต้องการ')).toBeInTheDocument();
@@ -292,7 +292,17 @@ describe('App', () => {
     render(<App />);
 
     expect(screen.getByRole('heading', { name: 'Current Projects' })).toBeInTheDocument();
+    expect(screen.getByText('Telehealth / Telemedicine Platform · Code Review Pilot AI')).toBeInTheDocument();
+    expect(screen.getAllByRole('button', { name: 'Expand' })).toHaveLength(document.querySelectorAll('[inert][aria-hidden="true"]').length);
     expect(screen.getAllByRole('button', { name: /Expand/i }).length).toBeGreaterThan(0);
     expect(screen.queryByRole('button', { name: /Collapse/i })).not.toBeInTheDocument();
+  });
+
+  it('shows roles and outcomes for featured projects', () => {
+    render(<App />);
+
+    expect(screen.getAllByText('My Role')).toHaveLength(2);
+    expect(screen.getAllByText('Outcome')).toHaveLength(2);
+    expect(screen.getByRole('navigation').querySelectorAll('[aria-current="location"]')).toHaveLength(1);
   });
 });

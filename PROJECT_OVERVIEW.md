@@ -51,6 +51,8 @@ The current Hero direction emphasizes enterprise delivery, cross-platform engine
    - Key achievements for each role
 
 5. **Projects**
+   - Featured case studies with contributor roles and demo-backed outcomes
+   - Mobile preview of featured project names while Current Projects is collapsed
    - Current phase from 2022 onward
    - Earlier phase up to 2021
    - Expandable archive cards for older sample projects
