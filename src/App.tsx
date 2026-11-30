@@ -675,6 +675,11 @@ function Projects({ content, language }: { content: LocalizedContent; language: 
               >
                 <project.icon className="text-cyan-700 dark:text-cyan-300" size={30} />
                 <h3 className="mt-4 text-xl font-bold text-navy-950 dark:text-white">{project.title}</h3>
+                {project.preview && (
+                  <a href={publicAsset(project.preview)} target="_blank" rel="noreferrer" className="mt-3 block rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-600">
+                    <img src={publicAsset(project.preview)} alt={`${language === 'th' ? 'เปิดภาพโครงการ' : 'Open project image'}: ${project.title}`} loading="lazy" className="aspect-video w-full rounded-lg object-contain" />
+                  </a>
+                )}
                 <p className="mt-2 text-sm leading-6 text-slate-700 dark:text-slate-300 sm:text-base">{project.description}</p>
                 {project.role && (
                   <p className="mt-3 text-sm leading-6 text-slate-700 dark:text-slate-300">

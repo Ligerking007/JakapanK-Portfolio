@@ -48,7 +48,7 @@ describe('App', () => {
 
     expect(screen.getByRole('heading', { name: 'Enterprise Software Delivery' })).toBeInTheDocument();
     expect(screen.getByText('Building smarter systems through AI integration and AI-assisted development.')).toBeInTheDocument();
-    expect(screen.getByText('Version 1.1.6')).toBeInTheDocument();
+    expect(screen.getByText('Version 1.1.7')).toBeInTheDocument();
     expect(screen.getByText('Cross-Platform Development')).toBeInTheDocument();
     expect(screen.getByText('AI Integration & Engineering')).toBeInTheDocument();
     expect(screen.getByText('Agile & DevOps Practice')).toBeInTheDocument();
@@ -68,7 +68,7 @@ describe('App', () => {
     expect(screen.getAllByText('จักรพันธ์ กันตา').length).toBeGreaterThan(0);
     expect(screen.getByRole('heading', { name: 'การส่งมอบซอฟต์แวร์ระดับองค์กร' })).toBeInTheDocument();
     expect(screen.getByText(/สร้างด้วย React, Vite, TypeScript, Tailwind CSS และ GitHub Pages/)).toBeInTheDocument();
-    expect(screen.getByText('เวอร์ชัน 1.1.6')).toBeInTheDocument();
+    expect(screen.getByText('เวอร์ชัน 1.1.7')).toBeInTheDocument();
     expect(screen.getAllByText('ประสบการณ์').length).toBeGreaterThan(0);
     expect(screen.getAllByText('เขียนโค้ด').length).toBeGreaterThan(0);
     expect(screen.getByText('เก็บความต้องการ')).toBeInTheDocument();
@@ -315,5 +315,16 @@ describe('App', () => {
     expect(screen.getAllByText('My Role')).toHaveLength(2);
     expect(screen.getAllByText('Outcome')).toHaveLength(2);
     expect(screen.getByRole('navigation').querySelectorAll('[aria-current="location"]')).toHaveLength(1);
+  });
+
+  it('lists the three telehealth AI projects and links available illustrations', () => {
+    render(<App />);
+
+    for (const name of ['AI Log Monitoring', 'AI Customer Insight', 'AI Prebooking Reminder']) {
+      expect(screen.getByRole('heading', { name })).toBeInTheDocument();
+    }
+    expect(screen.getByRole('link', { name: /Open project image: AI Log Monitoring/ })).toHaveAttribute('target', '_blank');
+    expect(screen.getByRole('link', { name: 'Open project image: AI Customer Insight' }).getAttribute('href')).toMatch(/\/projects\/ai-customer-insight\.png$/);
+    expect(screen.getByRole('link', { name: /Open project image: AI Prebooking Reminder/ }).getAttribute('href')).toMatch(/\/projects\/ai-prebooking-reminder\.png$/);
   });
 });

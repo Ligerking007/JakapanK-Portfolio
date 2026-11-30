@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 This project follows a practical date-based changelog. Version numbers are tracked in `package.json`.
 
+## [1.1.7] - 2026-11-30
+
+- Added three bilingual telehealth AI projects and project illustration links.
+
 ## [1.1.6] - 2026-11-30
 
 - Added bilingual contributor roles and outcomes for two featured projects.

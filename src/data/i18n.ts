@@ -20,6 +20,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import type { ExperienceItem, FocusItem, Project, SkillCategory } from './profile';
+import { telehealthAiProjects } from './profile';
 
 export type Language = 'en' | 'th';
 
@@ -335,6 +336,7 @@ const english: LocalizedContent = {
       icon: ClipboardCheck,
       links: [{ title: 'Live Demo', url: 'https://ligerking007.github.io/AutomateTestPilotAI/', type: 'demo' }],
     },
+    ...telehealthAiProjects,
   ],
   strengths: [
     { label: '16+ years building production software', icon: BriefcaseBusiness },
@@ -612,6 +614,21 @@ const thai: LocalizedContent = {
       technologies: english.projects[3].technologies,
       icon: ClipboardCheck,
       links: [{ title: 'ดูเดโม', url: 'https://ligerking007.github.io/AutomateTestPilotAI/', type: 'demo' }],
+    },
+    {
+      ...telehealthAiProjects[0],
+      description: 'ใช้ AI สรุปเหตุการณ์จากไทม์ไลน์ของนัดหมายแพทย์ทางไกลแต่ละรายการ',
+      impact: 'ระบบใช้กฎกำหนดระดับความรุนแรง ส่วน AI สรุปเหตุการณ์สำคัญ ผลกระทบ และสถานะการแก้ไข',
+    },
+    {
+      ...telehealthAiProjects[1],
+      description: 'ใช้ AI สรุปประสบการณ์และความคิดเห็นของลูกค้าในแต่ละนัดหมายแพทย์ทางไกล',
+      impact: 'รวมเหตุการณ์ในนัดหมาย คะแนนแบบสำรวจ และความคิดเห็น เพื่อแยกคำชมและข้อร้องเรียน',
+    },
+    {
+      ...telehealthAiProjects[2],
+      description: 'ใช้ AI โทรด้วยเสียงแบบเรียลไทม์เพื่อเตือนให้ผู้ป่วยยืนยันนัดหมายในแอป BH',
+      impact: 'ผู้ป่วยตอบเป็นภาษาไทยหรืออังกฤษได้ และยืนยันนัดหมายด้วยตนเองในแอป',
     },
   ],
   strengths: [

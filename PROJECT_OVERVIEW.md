@@ -51,6 +51,8 @@ The current Hero direction emphasizes enterprise delivery, cross-platform engine
    - Key achievements for each role
 
 5. **Projects**
+   - Telehealth AI projects for event monitoring, customer feedback summaries, and voice appointment reminders
+   - Project illustrations stored in `public/projects/` and available to open at full size
    - Featured case studies with contributor roles and demo-backed outcomes
    - Mobile preview of featured project names while Current Projects is collapsed
    - Current phase from 2022 onward
