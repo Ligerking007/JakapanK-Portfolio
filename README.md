@@ -44,6 +44,10 @@ base: '/JakapanK-Portfolio/';
 
 Vercel builds automatically use `/` because Vercel sets the `VERCEL=1` environment variable during build.
 
+```text
+https://jakapank-portfolio.vercel.app/
+```
+
 If the repository name changes, update the GitHub Pages base path before deploying.
 
 Public assets such as the favicon, profile photo, certificates, and archived project evidence are resolved through the Vite base path so the same app works locally, on GitHub Pages, and on Vercel.
