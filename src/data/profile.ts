@@ -40,6 +40,7 @@ export type Project = {
   description: string;
   impact: string;
   preview?: string;
+  image?: string;
   role?: string;
   technologies: string[];
   icon: LucideIcon;
@@ -172,13 +173,15 @@ export const telehealthAiProjects: Project[] = [
     impact: 'Rules assign severity. The AI summary explains key events, their impact, and whether issues recovered.',
     technologies: ['Microsoft Foundry', 'GPT-4.1-mini'],
     icon: MonitorCog,
-    preview: 'projects/ai-log-monitoring.png',
+    preview: 'projects/ai-log-monitoring.webp',
+    image: 'projects/ai-log-monitoring.png',
   },
   {
     title: 'AI Customer Insight',
     description: 'Summarizes the experience and customer feedback for each telehealth appointment.',
     impact: 'Combines appointment events, survey scores, and written feedback to surface praise and complaints.',
-    preview: 'projects/ai-customer-insight.png',
+    preview: 'projects/ai-customer-insight.webp',
+    image: 'projects/ai-customer-insight.png',
     technologies: ['Microsoft Foundry', 'GPT-4.1-mini'],
     icon: MessageSquareCode,
   },
@@ -188,7 +191,8 @@ export const telehealthAiProjects: Project[] = [
     impact: 'Patients can respond in Thai or English and complete confirmation in the app.',
     technologies: ['Microsoft Foundry', 'gpt-realtime-2', 'Azure Communication Services'],
     icon: MonitorCog,
-    preview: 'projects/ai-prebooking-reminder.png',
+    preview: 'projects/ai-prebooking-reminder.webp',
+    image: 'projects/ai-prebooking-reminder.png',
   },
 ];
 

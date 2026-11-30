@@ -322,6 +322,9 @@ describe('App', () => {
 
     for (const name of ['AI Log Monitoring', 'AI Customer Insight', 'AI Prebooking Reminder']) {
       expect(screen.getByRole('heading', { name })).toBeInTheDocument();
+      const image = screen.getByRole('img', { name: `Open project image: ${name}` });
+      expect(image.getAttribute('src')).toMatch(/\.webp$/);
+      expect(image).toHaveAttribute('loading', 'lazy');
     }
     expect(screen.getByRole('link', { name: /Open project image: AI Log Monitoring/ })).toHaveAttribute('target', '_blank');
     expect(screen.getByRole('link', { name: 'Open project image: AI Customer Insight' }).getAttribute('href')).toMatch(/\/projects\/ai-customer-insight\.png$/);
