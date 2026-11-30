@@ -1,4 +1,4 @@
-export type CertificateProvider = 'FutureSkill' | 'LinkedIn Learning' | 'SkillLane' | 'Trainocate';
+export type CertificateProvider = 'Anthropic' | 'FutureSkill' | 'LinkedIn Learning' | 'SkillLane' | 'Skooldio' | 'Trainocate';
 
 export type Certificate = {
   title: string;
@@ -8,6 +8,8 @@ export type Certificate = {
 };
 
 export const certificates: Certificate[] = [
+  { title: 'Claude Code 101', provider: 'Anthropic', category: 'AI & Productivity', file: 'certificates/anthropic/claude-code-101.pdf' },
+  { title: 'Product Management Champion Bootcamp', provider: 'Skooldio', category: 'Product Management', file: 'certificates/skooldio/product-management-champion-bootcamp.jpg' },
   { title: 'AI for Work and Productivity', provider: 'FutureSkill', category: 'AI & Productivity', file: 'certificates/futureskill/ai-for-work-and-productivity.pdf' },
   { title: 'ChatGPT for Business', provider: 'FutureSkill', category: 'AI & Productivity', file: 'certificates/futureskill/chatgpt-for-business.pdf' },
   { title: 'ChatGPT Fundamentals', provider: 'FutureSkill', category: 'AI & Productivity', file: 'certificates/futureskill/chatgpt-fundamentals.pdf' },
@@ -81,4 +83,4 @@ export const certificates: Certificate[] = [
   { title: 'Microsoft Azure Fundamentals', provider: 'Trainocate', category: 'DevOps & Cloud', file: 'certificates/trainocate/microsoft-azure-fundamentals.pdf' },
 ];
 
-export const certificateProviders: CertificateProvider[] = ['LinkedIn Learning', 'FutureSkill', 'SkillLane', 'Trainocate'];
+export const certificateProviders: CertificateProvider[] = ['Anthropic', 'Skooldio', 'LinkedIn Learning', 'FutureSkill', 'SkillLane', 'Trainocate'];

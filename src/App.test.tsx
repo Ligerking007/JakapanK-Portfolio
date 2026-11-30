@@ -298,6 +298,17 @@ describe('App', () => {
     expect(screen.queryByRole('button', { name: /Collapse/i })).not.toBeInTheDocument();
   });
 
+  it('links the Anthropic PDF and Skooldio image certificates', () => {
+    render(<App />);
+
+    const claude = screen.getByRole('link', { name: /Claude Code 101/ });
+    const skooldio = screen.getByRole('link', { name: /Product Management Champion Bootcamp/ });
+
+    expect(claude.getAttribute('href')).toMatch(/certificates\/anthropic\/claude-code-101\.pdf$/);
+    expect(skooldio.getAttribute('href')).toMatch(/certificates\/skooldio\/product-management-champion-bootcamp\.jpg$/);
+    expect(skooldio).toHaveTextContent('View Certificate');
+  });
+
   it('shows roles and outcomes for featured projects', () => {
     render(<App />);
 

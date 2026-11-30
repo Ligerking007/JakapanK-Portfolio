@@ -59,6 +59,7 @@ export type LocalizedContent = {
     lifecycle: string;
     keyAchievements: string;
     viewCertificate: string;
+    viewCertificateImage: string;
     certificatesCount: string;
     providers: string;
     topics: string;
@@ -203,6 +204,7 @@ const english: LocalizedContent = {
     lifecycle: 'Full SDLC Coverage',
     keyAchievements: 'Key Achievements',
     viewCertificate: 'View PDF',
+    viewCertificateImage: 'View Certificate',
     certificatesCount: 'Certificates',
     providers: 'Providers',
     topics: 'Topics',
@@ -480,6 +482,7 @@ const thai: LocalizedContent = {
     lifecycle: 'ครอบคลุม Full SDLC',
     keyAchievements: 'ผลงานสำคัญ',
     viewCertificate: 'ดูไฟล์ PDF',
+    viewCertificateImage: 'ดูใบรับรอง',
     certificatesCount: 'ใบรับรอง',
     providers: 'ผู้ให้บริการ',
     topics: 'หมวดหมู่',

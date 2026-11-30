@@ -67,6 +67,7 @@ The current Hero direction emphasizes enterprise delivery, cross-platform engine
    - Recent credentials
    - Earlier credentials up to 2021
    - Provider-based certificate grouping
+   - PDF and image evidence, including Claude Code 101 and Product Management Champion Bootcamp
    - Expandable panels for large certificate lists
 
 7. **Education**

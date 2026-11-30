@@ -800,7 +800,7 @@ function Certificates({ content }: { content: LocalizedContent }) {
                           <span className="mt-3 block text-base font-bold leading-6 text-navy-950 dark:text-white">{certificate.title}</span>
                         </span>
                         <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-cyan-800 transition group-hover:text-cyan-700 dark:text-cyan-200 dark:group-hover:text-cyan-100">
-                          {content.labels.viewCertificate}
+                          {certificate.file.endsWith('.pdf') ? content.labels.viewCertificate : content.labels.viewCertificateImage}
                           <ExternalLink size={15} />
                         </span>
                       </motion.a>
